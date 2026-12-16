@@ -1,0 +1,7 @@
+{"level": 2, "use": "office", "core": "calculator display, digit keys, + − × ÷ =, clear, add VAT 18% and remove VAT buttons, Hebrew", "asked": "special design; like an old scientific calculator", "theme": null, "manner": "old scientific calculator", "build": "pingpong",
+ "ideas": [
+  {"name": "Retro LCD body", "body": "keys layout: charcoal body edge to edge, greenish LCD window on top, rows of small hard keys", "move": "digits", "holds": "LCD shows the number in dark segment-like digits, small LCD flags show VAT state", "own": false, "ground": "#2B2D31 #3A3D43 #F2994A, dark #1E1F22 #33363C #F2994A", "rows": "key rows of 5", "fit": 5, "calm": false},
+  {"name": "LCD strip only", "body": "count layout: one long LCD window with digits, keys below", "move": "digits", "holds": "LCD window holds the value", "own": false, "ground": "#34373C #C9D3B4 #E5533D, dark #1E1F22 #9FAA8C #E5533D", "rows": "key rows", "fit": 4, "calm": false},
+  {"name": "Function keys", "body": "keys layout: shifted labels above keys in orange", "move": "keys", "holds": "keys hold the actions, LCD the value", "own": false, "ground": "#3B3E44 #50545B #F0A23B, dark #26282C #3E4248 #F0A23B", "rows": "key rows", "fit": 4, "calm": false},
+  {"name": "Plain body", "body": "type and one LCD box", "move": "keys", "holds": "box shows the number", "own": false, "ground": "#2E3034 #40434A #D9D9D9, dark #1C1D20 #2E3034 #D9D9D9", "rows": "key rows", "fit": 3, "calm": true}
+ ]}
